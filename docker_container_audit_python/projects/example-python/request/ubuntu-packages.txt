@@ -1,0 +1,4 @@
+# --- 自動では分からない Ubuntu パッケージ（1 行に 1 つ）---
+ca-certificates
+python3
+libodbc2  # pyodbc が使う ODBC ドライバーマネージャー
